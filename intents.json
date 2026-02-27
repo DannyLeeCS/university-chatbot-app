@@ -1,0 +1,141 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "^(hi|hello|hey|hiya)\\b.*$",
+        "^good\\s*(morning|afternoon|evening)\\b.*$",
+        ".*\\b(whats\\s*up|what\\s*up|what\\s*s\\s*up|what\\s*'?s\\s*up)\\b.*"
+      ],
+      "responses": [
+        "Hello {name}! I am the SMU IT Helpdesk bot. How can I help you today?",
+        "Hi {name}! What IT issue are you facing?",
+        "Hey {name}! Tell me what you need help with (login, Wi-Fi, hours, or contact)."
+      ]
+    },
+    {
+      "tag": "help",
+      "patterns": [
+        ".*\\bhelp\\b.*",
+        ".*\\bassist\\b.*",
+        ".*\\bassistance\\b.*",
+        ".*\\bwhat\\s+can\\s+you\\s+do\\b.*",
+        ".*\\bhow\\s+do\\s+you\\s+work\\b.*",
+        "^\\s*(menu|options)\\s*$"
+      ],
+      "responses": [
+        "I can help with login problems, password resets, Wi-Fi issues, helpdesk hours, and contact info.",
+        "Options: Login issues, Password reset, Wi-Fi Problems, Help desk Opening hours, Help desk contact info."
+      ]
+    },
+    {
+      "tag": "login_issue",
+      "patterns": [
+        ".*\\b(can\\s*'?\\s*t|ca\\s*n\\s*'?\\s*t|can\\s*t|cannot|unable\\s+to|failed\\s+to)\\b.*\\b(log\\s*in|login|sign\\s*in|signin)\\b.*",
+        ".*\\b(log\\s*in|login|sign\\s*in|signin)\\b.*\\b(problem|issue|error|trouble|stuck)\\b.*",
+        ".*\\b(stuck)\\b.*\\b(login|log\\s*in|sign\\s*in|signin)\\b.*",
+        ".*\\b(account)\\b.*\\b(locked|disabled|blocked|suspended)\\b.*",
+          ".*\\bcannot\\b.*\\b(log\\s*in|login|sign\\s*in|signin)\\b.*",
+        ".*\\b(university\\s+account|student\\s+portal|portal)\\b.*\\b(log\\s*in|login|sign\\s*in|signin)\\b.*"
+      ],
+      "responses": [
+        "It sounds like a login issue. Try click on 'clear cache' and follow instructions.",
+        "Try checking Caps Lock and logging in again.",
+        "If you forgot your password, please tell me here.",  
+        "If your account says 'locked', the IT Helpdesk can unlock it. Would you like the contact details? Type 'IT helpdesk details'."
+      ]
+    },
+    {
+      "tag": "password_reset",
+      "patterns": [
+        ".*\\b(forgot|forget|forgotten)\\b.*\\b(password|passcode)\\b.*",
+        ".*\\b(reset|change|update)\\b.*\\b(password|passcode)\\b.*",
+        ".*\\b(password|passcode)\\b.*\\b(not\\s+working|doesnt\\s+work|incorrect|wrong)\\b.*"
+      ],
+      "responses": [
+        "OK {name}! To reset your SMU password, go to reset.smu-password.edu and follow the instructions.",
+        "If you have followed instructions on reset.smu-password.edu but the reset email does not arrive, check spam or contact the IT Helpdesk.",
+        "Instructions to reset password can be found on reset.smu-password.edu. Remember to use a strong password and avoid reusing old passwords."
+      ]
+    },
+    {
+      "tag": "wifi_issue",
+      "patterns": [
+        ".*\\b(wi-?fi|wifi|wireless|internet)\\b.*\\b(not\\s+working|down|slow|unstable|disconnecting|no\\s+connection)\\b.*",
+        ".*\\b(can\\s*'?\\s*t|ca\\s*n\\s*'?\\s*t|can\\s*t|cannot|unable\\s+to)\\b.*\\b(connect|join|access)\\b.*\\b(to\\b.*)?\\b(wi-?fi|wifi|wireless)\\b.*",
+          ".*\\b(can\\s*'?\\s*t|ca\\s*n\\s*'?\\s*t|can\\s*t|can\\s+not|cannot|unable\\s+to)\\b.*\\b(connect|join|access)\\b.*\\b(to\\b.*)?\\b(wi-?fi|wifi|wireless)\\b.*",
+        ".*\\b(eduroam)\\b.*\\b(problem|issue|error|fail|failed)\\b.*"
+      ],
+      "responses": [
+        "Try turning Wi-Fi off and on, then reconnecting to the network.",
+        "Make sure you are connected to SMU-Secure or SMU-Guest.",
+        "If you are connected to SMU-Secure or SMU-Guest and turning Wi-Fi off and on does not work, the IT Helpdesk can check for outages. Tell me if you need their contact."
+      ]
+    },
+    {
+      "tag": "wifi_info",
+      "patterns": [
+        ".*\\b(wifi\\s+password|wi-?fi\\s+password|guest\\s+wifi|guest\\s+password)\\b.*",
+        ".*\\b(what\\s+is\\s+(the\\s+)?wi-?fi)\\b.*",
+        ".*\\b(what\\s+is\\s+(the\\s+)?wifi)\\b.*",
+        ".*\\b(what\\s+is\\s+(the\\s+)?wi\\s*fi)\\b.*",
+        ".*\\b(wifi\\s+details|wifi\\s+info|wifi\\s+information)\\b.*",
+        ".*\\b(wi-?fi|wifi)\\b.*\\b(details|info|information)\\b.*",
+        "^\\s*wi-?fi\\s*\\?\\s*$"
+      ],
+      "responses": [
+        "SMU Wi-Fi networks: SMU-Secure for students and staff, SMU-Guest for visitors.",
+        "The SMU-Guest Wi-Fi password is SMUguest2025!"
+      ]
+    },
+    {
+      "tag": "opening_hours",
+      "patterns": [
+        "^\\s*opening\\s+hours\\s*$",
+        "^\\s*it\\s+support\\s+hours\\s*$",
+        "^\\s*helpdesk\\s+hours\\s*$",
+        ".*\\b(opening\\s+hours|opening\\s+time|hours)\\b.*",
+        ".*\\b(it\\s+support|it\\s+helpdesk|helpdesk)\\b.*\\bhours\\b.*",
+        ".*\\b(what\\s+time|when)\\b.*\\b(open|close|closing)\\b.*"
+      ],
+      "responses": [
+        "The SMU IT Helpdesk is open Monday to Friday, 08:30 to 17:30.",
+        "Helpdesk hours are 08:30 to 17:30 on weekdays."
+      ]
+    },
+    {
+      "tag": "contact_info",
+      "patterns": [
+        ".*\\b(contact|phone|email|call|hotline)\\b.*\\b(helpdesk|it\\s+support|it\\s+helpdesk)\\b.*",
+        ".*\\b(how\\s+do\\s+i\\s+contact|how\\s+do\\s+i\\s+reach)\\b.*\\b(it\\s+support|helpdesk|it\\s+helpdesk)?\\b.*",
+        ".*\\b(phone\\s+number)\\b.*\\b(helpdesk|it\\s+support|it\\s+helpdesk)\\b.*",
+        ".*\\b(email)\\b.*\\b(helpdesk|it\\s+support|it\\s+helpdesk)\\b.*",
+        ".*\\bwhere\\b.*\\b(helpdesk|it\\s+helpdesk|it\\s+support)\\b.*",
+          ".*\\b(help\\s*desk|helpdesk|it\\s+support|it\\s+helpdesk)\\b.*\\b(contact|info|information)\\b.*"
+      ],
+      "responses": [
+        "SMU IT Helpdesk contact: Phone 028-7300-1122, Email ithelpdesk@smu-example.edu.",
+        "The SMU IT Helpdesk is located in Building A, Level 1 (next to Student Services)."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        ".*\\b(bye|goodbye|see\\s+you|cya|later|farewell)\\b.*"
+      ],
+      "responses": [
+        "Goodbye {name}! If you need more help, feel free to come back.",
+        "Thanks for chatting {name}. Take care!"
+      ]
+    },
+    {
+      "tag": "exit",
+      "patterns": [
+        "^\\s*(exit|quit)\\s*$"
+      ],
+      "responses": [
+        "Goodbye {name}!"
+      ]
+    }
+  ]
+}

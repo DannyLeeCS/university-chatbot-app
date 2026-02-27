@@ -1,0 +1,46 @@
+{
+  "moods": [
+    {
+      "tag": "angry",
+      "patterns": [
+        ".*\\b(angry|furious|pissed|mad)\\b.*",
+        ".*\\b(this\\s+is\\s+ridiculous|this\\s+is\\s+stupid|so\\s+annoying)\\b.*",
+        ".*\\b(still\\s+not\\s+working|keeps\\s+failing|always\\s+broken)\\b.*"
+      ],
+      "responses": [
+        "I understand this is frustrating {name}. Let us sort this out step by step."
+      ]
+    },
+    {
+      "tag": "scared",
+      "patterns": [
+        ".*\\b(scared|scare|scar|worry|worried|afraid|panic|panicking)\\b.*",
+        ".*\\b(hacked|security\\s+issue|account\\s+compromised|someone\\s+accessed)\\b.*",
+        ".*\\b(lost\\s+my\\s+data|data\\s+gone)\\b.*"
+      ],
+      "responses": [
+        "That sounds worrying {name}, but do not panic. I will help you take the right steps."
+      ]
+    },
+    {
+      "tag": "confused",
+      "patterns": [
+        ".*\\b(confused|confuse|confusing|frustrating|lost|not\\s+sure|no\\s+idea|dont\\s+understand|do\\s+not\\s+understand)\\b.*",
+        ".*\\b(how\\s+does\\s+this\\s+work|what\\s+should\\s+i\\s+do)\\b.*",
+        ".*\\b(disappointed|disappoint|sad|let\\s+down|expected\\s+more)\\b.*"
+      ],
+      "responses": [
+        "Cheer up {name}. I will explain this clearly and guide you through it."
+      ]
+    },
+    {
+      "tag": "neutral",
+      "patterns": [
+        ".*"
+      ],
+      "responses": [
+        ""
+      ]
+    }
+  ]
+}
