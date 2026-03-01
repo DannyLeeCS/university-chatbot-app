@@ -1,10 +1,16 @@
-# SMU IT Helpdesk Chatbot 🤖
+# SMU IT Helpdesk Chatbot
 
 A progressive chatbot development project that demonstrates fundamental data programming concepts through building a conversational AI system for IT support.
 
 ## Overview
 
 This project showcases the development of a multi-stage chatbot for handling SMU IT Helpdesk queries. It demonstrates practical applications of Python programming concepts ranging from basic data structures to advanced NLP techniques.
+
+## Interaction screenshot
+<img width="1436" height="662" alt="image" src="https://github.com/user-attachments/assets/ca7a6f84-9e94-410a-b851-b2d35ef71918" />
+
+## Demo video
+https://drive.google.com/file/d/1rig3aPQW5ys2eNNV62kVbFFBDNFVod7V/view?usp=sharing
 
 **Key Features:**
 - Context-aware responses with user personalization
